@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create + Read Data</title>
+</head>
+<body>
+
+    <h1>Create + Read Data</h1>
+    <form id="userForm">
+        Name :<input type="text" id="name" placeholder="enter your name" required> <br> <br>
+        Email :<input type="email" id="email" placeholder="enter your email" required> <br> <br>
+        Contact :<input type="number" id="contact" placeholder="enter your contact" required> <br> <br>
+        Age :<input type="number" id="age" placeholder="enter your age" required> <br> <br>
+        Course :<input type="text" id="course" placeholder="enter your course" required> <br> <br>
+        Image :<input type="file" id="image" required> <br> <br>
+        <button type="submit">Save Create And Read Data</button>
+    </form>
+    <br><br>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>S.No</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Image</th>
+            </tr>
+        </thead>
+        <tbody id=userList></tbody>
+    </table>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
